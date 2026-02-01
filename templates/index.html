@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Sales Data</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Car Sales Data</h1>
+
+    <div class="container">
+        <div class="query-container">
+            <label for="query-input">Custom Query:</label>
+            <input type="text" id="query-input" placeholder="e.g., SELECT * FROM Sales WHERE price > 50000">
+            <button id="query-button">Run Query</button>
+        </div>
+
+        <table id="sales-table">
+            <thead>
+                <!-- Headers will be dynamically generated -->
+            </thead>
+            <tbody id="sales-table-body"></tbody>
+        </table>
+
+        <div class="pagination-container" id="pagination-container">
+            <button id="prev-button" disabled>Previous</button>
+            <span id="page-info">Page 1 of 1</span>
+            <button id="next-button" disabled>Next</button>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
